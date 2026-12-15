@@ -51,8 +51,7 @@ window.SITE_CONTENT = {
       "date": "Research internship",
       "title": "3D Single-Object Tracking",
       "affiliation": "State Key Laboratory of Networking and Switching Technology, BUPT",
-      "body": "I reproduced CXTrack, PTTR, BEVTrack, P2P and PillarTrack in PyTorch. I then studied how bird’s-eye view (BEV) features, multi-scale fusion and temporal information affect tracking in sparse point clouds.",
-      "result": "On KITTI Tracking, my modified model improved on PillarTrack by an average of 2.775 points in Success and 3.075 points in Precision across cars, cyclists, pedestrians and vans."
+      "body": "I proposed CCTrack and R2Track, two methods for 3D single-object tracking in sparse point clouds."
     }
   ],
   "honors": [
